@@ -1,0 +1,20 @@
+sanstitre  -  08.03.2026
+
+******************************************
+aire du triangle
+******************************************
+
+1   FONCTIONS_UTILISEES
+2   VARIABLES
+3     B EST_DU_TYPE NOMBRE
+4     H EST_DU_TYPE NOMBRE
+5     A EST_DU_TYPE NOMBRE
+6   DEBUT_ALGORITHME
+7     AFFICHER "soit B la base du triangle"
+8     LIRE B
+9     AFFICHER "soit H la hauteur du triangle"
+10    LIRE H
+11    AFFICHER "soit A l'aire du triangle"
+12    A PREND_LA_VALEUR (B*H)/2
+13    AFFICHER A
+14  FIN_ALGORITHME
